@@ -2,20 +2,72 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
 <title>bauzy.me</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f1115;color:#e8eaed;font:16px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-main{text-align:center;padding:24px}
-h1{font-size:28px;font-weight:600;letter-spacing:.02em}
-p{margin-top:10px;font-size:14px;color:#8b939e}
+html,body{height:100%}
+body{background:#fff;color:#111;font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+.bg{position:fixed;inset:0;z-index:0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;pointer-events:none}
+.bg img{display:block;height:100%;width:auto;flex:none}
+.stage{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;height:100vh;height:100dvh;padding:clamp(48px,11vh,130px) 24px clamp(40px,10vh,90px)}
+.logo{display:block;width:clamp(150px,30vh,300px);max-width:62vw;height:auto}
+.wordmark{display:block;width:clamp(220px,30vw,460px);height:auto;margin-top:clamp(28px,7vh,72px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;min-width:clamp(180px,22vw,232px);height:clamp(48px,6vh,56px);padding:0 36px;border:1px solid #f43f5e;border-radius:999px;background:#f43f5e;color:#fff;font-size:clamp(14px,1.6vh,16px);letter-spacing:.12em;text-decoration:none;box-shadow:0 10px 24px -8px rgba(244,63,94,.55);transition:transform .28s cubic-bezier(.4,0,.2,1),box-shadow .28s,background-color .28s,border-color .28s}
+.btn:hover{background:#e11d48;border-color:#e11d48;transform:translateY(-2px);box-shadow:0 16px 32px -10px rgba(244,63,94,.6)}
+.btn:active{transform:translateY(0) scale(.985);box-shadow:0 8px 18px -8px rgba(244,63,94,.5)}
+.btn:focus-visible{outline:2px solid #f43f5e;outline-offset:4px}
+@media (max-width:480px){.wordmark{margin-top:36px}.btn{min-width:200px;height:50px}}
+@media (max-height:520px){.stage{padding-top:24px;padding-bottom:20px}.logo{width:clamp(80px,20vh,120px)}.wordmark{width:clamp(180px,30vw,300px);margin-top:16px}}
 </style>
 </head>
 <body>
-<main>
-<h1>bauzy.me</h1>
-<p>占位页 · 链路验证用</p>
+<div class="bg"><img src="assets/svg/particles.svg" alt=""></div>
+<main class="stage">
+<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 987" role="img" aria-label="bauzy.me 标志"><style>
+.ink{fill:none;stroke:#F43F5E;stroke-width:27;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.02;stroke-dashoffset:1.02;animation:6.85s cubic-bezier(.42,0,.45,1) infinite}
+@keyframes s0{0%{stroke-dashoffset:1.02}20.86%,100%{stroke-dashoffset:.02}}
+@keyframes s1{0%,19.84%{stroke-dashoffset:1.02}28.82%,100%{stroke-dashoffset:.02}}
+@keyframes s2{0%,28.28%{stroke-dashoffset:1.02}34.41%,100%{stroke-dashoffset:.02}}
+@keyframes s3{0%,34.04%{stroke-dashoffset:1.02}38.72%,100%{stroke-dashoffset:.02}}
+@keyframes s4{0%,38.44%{stroke-dashoffset:1.02}43.11%,100%{stroke-dashoffset:.02}}
+@keyframes s5{0%,42.83%{stroke-dashoffset:1.02}47.5%,100%{stroke-dashoffset:.02}}
+@keyframes s6{0%,47.21%{stroke-dashoffset:1.02}51.88%,100%{stroke-dashoffset:.02}}
+@keyframes s7{0%,51.61%{stroke-dashoffset:1.02}56.41%,100%{stroke-dashoffset:.02}}
+@keyframes s8{0%,56.13%{stroke-dashoffset:1.02}92.7%,100%{stroke-dashoffset:.02}}
+.tip{opacity:0;offset-path:var(--q);offset-rotate:0deg;animation:6.85s cubic-bezier(.42,0,.45,1) infinite}
+@keyframes s0t{0%{opacity:0;offset-distance:0}.1%,19.4%{opacity:1}20.86%,100%{opacity:0;offset-distance:100%}}
+@keyframes s1t{0%,19.84%{opacity:0;offset-distance:0}19.94%,28.19%{opacity:1}28.82%,100%{opacity:0;offset-distance:100%}}
+@keyframes s2t{0%,28.28%{opacity:0;offset-distance:0}28.38%,33.98%{opacity:1}34.41%,100%{opacity:0;offset-distance:100%}}
+@keyframes s3t{0%,34.04%{opacity:0;offset-distance:0}34.14%,38.39%{opacity:1}38.72%,100%{opacity:0;offset-distance:100%}}
+@keyframes s4t{0%,38.44%{opacity:0;offset-distance:0}38.54%,42.78%{opacity:1}43.11%,100%{opacity:0;offset-distance:100%}}
+@keyframes s5t{0%,42.83%{opacity:0;offset-distance:0}42.93%,47.18%{opacity:1}47.5%,100%{opacity:0;offset-distance:100%}}
+@keyframes s6t{0%,47.21%{opacity:0;offset-distance:0}47.31%,51.56%{opacity:1}51.88%,100%{opacity:0;offset-distance:100%}}
+@keyframes s7t{0%,51.61%{opacity:0;offset-distance:0}51.71%,56.07%{opacity:1}56.41%,100%{opacity:0;offset-distance:100%}}
+@keyframes s8t{0%,56.13%{opacity:0;offset-distance:0}56.23%,90.14%{opacity:1}92.7%,100%{opacity:0;offset-distance:100%}}
+</style><defs><g id="p"><circle r="24" fill="#F43F5E" opacity=".085"/><circle r="8.8" fill="#231F20"/><circle r="3.2" cx="-2.5" cy="-2.7" fill="#fff" opacity=".5"/></g></defs>
+<path class="ink" id="s0" pathLength="1" style="animation-name:s0" d="M286 351 c-.1-5.4-1.7-21.7-.9-32.7 s3.9-25.7 5.7-33.6 2.6-8.9 5.1-13.9 5.9-7.2 9.8-16 9.1-27.6 13.7-36.4 7.5-10.9 13.8-16 17.9-9.9 23.6-14.9 7.8-11.6 10.7-15.3 1.9-3.6 6.8-6.8 15.8-8.6 22.7-13 13.4-10.2 18.6-13.1 4.9-2.7 12.3-4.1 23.1-2.1 32.1-4.7 15.3-8.2 21.5-10.9 10.7-4 15.8-5.3 9.4-1.9 15.1-2.2 12.5-.5 19.1 .2 12.7 1.6 20.3 4.1 16.4 9.1 25.5 11 21.8-.2 29.1 .3 10.3 1.5 14.7 2.9 4 .9 11.5 5.9 27.2 19 34 24.2 3.8 3.4 6.5 7.2 5 11 9.6 16 13.4 9.5 18 13.8 6.7 6.8 9.8 11.9 6.5 12.3 8.5 18.5 3.2 10.7 3.5 18.5-2.1 19.6-2 28.5 2.2 18.8 2.4 24.8-.1 7.1-1.4 11.2-2.8 8.9-6.4 13.3-11 7.6-15 13.5-5.7 15.8-9.4 22.1-10.7 11.1-12.8 15.5-.8 6.3-.1 10.8 2.3 12.1 4.1 16.3 3.3 5.8 6.7 9.1-.7 1.6 13.6 10.4 51.4 28.9 72.7 41.9 41.7 26.3 55 36.2 20.5 18.2 25 23.7 2 5.3 2.2 9 .6 7.4-1.4 13.2-5.6 14-10.5 21.7-12.8 17.7-19 24.1-10.5 9.4-18.1 14.1-14.3 11.4-27.7 14.2-37.7 2.3-52.8 2.7-20.8 1.1-37.8-.4-48-5.7-64.6-8.4-25.3-5-34.9-7.5-19-6.4-22.8-7.7"/>
+<path class="ink" id="s1" pathLength="1" style="animation-name:s1" d="M286 351 c-.9 1.6 .1 3.5-5.3 9.8 s-19.8 20.1-26.9 28.4-11.4 14.7-16 21.5-6 8.9-11.5 19.3-13.2 29.3-21.3 43.3-22.1 32.3-27.2 40.9-2.7 7.3-3.3 10.6-.8 5.8-.4 9.1-.2 4.9 2.7 10.8 6.5 14.4 14.3 24.2 20 23.3 32.5 34.5 34.3 25.7 42.2 33.1 4.8 5.4 5.4 11.4-.6 15.1-1.7 24.9-2.5 21.7-5.1 34-5.8 26-10.3 39.8-8.2 25.3-17.1 43.1-29.9 52.8-35.9 63.3"/>
+<path class="ink" id="s2" pathLength="1" style="animation-name:s2" d="M385 375 c-.6 1.4-2.4 4.4-3.4 8.6 s-2.4 9.1-2.9 16.8-3.2 10.6-.3 29.7 13.9 65.7 17.6 84.9 3.6 20.9 4.6 30.1 1.6 15.7 1.4 25.5-.3 21.9-2.3 33.1-6.6 26.3-9.4 34.2-4.1 9-7.1 13.1-7.8 8.5-10.9 11.2-4.5 3.5-8 4.8-6.9 2.6-12.9 2.7-13.4 .7-23-2-25-10.7-34.4-13.8-18.3-4.1-22-4.9"/>
+<path class="ink" id="s3" pathLength="1" style="animation-name:s3" d="M511 401 c1.8-1.5 6.9-6.4 10.5-8.9 s8.3-3.7 11.6-5.9 4.3-5.2 8.2-7.5 11.2-3.7 15.1-6.2 3.8-6.9 8.2-9.1 15.4-3.6 18.4-4.3"/>
+<path class="ink" id="s4" pathLength="1" style="animation-name:s4" d="M557 374 c1.4 1.8 6.6 7.4 8.5 10.6 s2.5 5.6 2.9 8.8 .5 8.1-.4 10.6-2.6 3.8-4.9 4.8-5.3 1.5-8.7 .8-9.3-3.4-11.8-4.9-1.8-1.4-3-4.5-3.8-11.9-4.5-14.2"/>
+<path class="ink" id="s5" pathLength="1" style="animation-name:s5" d="M518 644 c3.2-.8 11.9-3.6 19.4-4.6 s19.3-1.5 25.5-1.3 5.9 1.9 11.9 2.3 11.5-1.6 24.2 .2 37.7 7.9 52 10.4 23.6 3.8 34.3 4.6 20.2 .9 29.9 .1 20.5-2.4 28.4-4.4 14.1-5 19-7.5 7.7-4.3 10.3-7.9 4.2-11.6 5-13.9"/>
+<path class="ink" id="s6" pathLength="1" style="animation-name:s6" d="M837 511 c-1.3 .9-3 4.3-7.9 5.2 s-14.4-.5-21.4 .1-15.9 2.4-20.8 3.6-6.3 2-8.6 3.5-3.7 2.8-4.9 5.2-2.2 5.7-2.2 9 1.1 7.6 2.7 10.9 4 6.3 6.9 9.2 7.6 6.7 10.5 8.6 4.5 2.5 6.9 2.9 5.4 .2 7.3-.4 2.5-1 4.1-3.2 4.4-8.1 5.3-9.8"/>
+<path class="ink" id="s7" pathLength="1" style="animation-name:s7" d="M573 642 c-1.2 6.9-5.6 30.7-7.1 41.1 s-1.8 13.5-1.9 21.2 .5 18.1 1.4 25.4 .8 9.7 3.9 18.4 6.7 19.6 15.1 33.8 27.1 38.8 35.1 51.5 7.9 12.1 13.1 24.6 14.5 37.4 18.6 50.4 4.8 23 5.7 27.6"/>
+<path class="ink" id="s8" pathLength="1" style="animation-name:s8" d="M657 936 c-.7 1-2.1 4.2-4.1 5.8 s3.8 .5-8.1 3.9-44.5 12.5-63.3 16.3-32.2 5.4-49.3 6.7-36.1 1.6-53.4 1.1-32.3-1.6-50.3-4.2-38.7-6.5-57.4-11.2-36.5-10.1-54.9-17.1-41.8-18.4-55.6-25.2-18.2-10-27.4-15.9-22.1-14.4-28-19.4-6.2-7.2-7.5-10.6 .6-8.3-.2-9.7-2.5 1.4-4.3 1.4-4.3-.4-6.9-1.1-6.2-1.9-8.7-3.1 1.6 3.2-6.2-4.4-29.3-29.2-40.2-41.3-16.6-19.5-25.3-31.6-17.4-24.5-26.6-41-22.1-42.9-28.9-58.1-7.6-19.5-11.6-33.2-9.2-29.9-12.7-48.8-6.9-48.5-8.5-64.5-1.2-20.5-1.3-31.3 .2-21.5 1-33.5 1.7-23.7 3.9-38.4 5.8-34.3 9.6-50 8.2-30 13.2-44.6 9.8-27.6 17.2-42.9 17.7-34 27-48.8 17.9-26.3 28.9-40.1 23.3-28.5 37.3-42.6 32.2-30.1 46.7-41.8 26.2-19.8 40.2-28.5 30.2-17.2 44.1-24.1 22.5-11 39-16.8 43.5-14.1 60.4-18.4 24.7-5.7 40.8-7.8 39.7-4.2 56-5 27-.8 41.9 .2 31.8 3 47.7 5.7 35.5 7.7 47.6 10.8 14.1 3.8 24.9 7.6 25.9 9.2 39.7 15.3 28.8 13.4 43.1 21.5 31.9 19.8 42.8 27.1 13.8 9.4 23 16.9 22.7 18.7 32.5 27.9 16.7 16.4 26 27.2 21.4 26.2 29.8 37.7 13.7 20 20.6 31.5 14.6 25.3 20.6 37.5 11.1 24.8 15.4 35.7 6.7 16.9 10.4 29.7 8.7 30.4 11.9 47.1 5.7 37.7 7.3 53 2 26.4 2.2 39.1-.1 23.3-1.2 37.5-3 31.8-5.6 47.7-6.8 34.2-10.1 47.8-4.6 19.5-9.8 34-16 40.1-21.8 53-6.8 14.5-12.8 24.7-14.6 24.6-22.9 36.5-17.5 23.8-26.9 34.9-19.4 22-29.4 31.8-19.2 18.1-30.7 27.2-26.2 19.6-38.5 27.8-23 14.6-35.2 21.2-27.4 14.4-38.4 18.5-23 4.8-27.6 5.8"/>
+<use class="tip" href="#p" style="--q:url(#s0);animation-name:s0t"/>
+<use class="tip" href="#p" style="--q:url(#s1);animation-name:s1t"/>
+<use class="tip" href="#p" style="--q:url(#s2);animation-name:s2t"/>
+<use class="tip" href="#p" style="--q:url(#s3);animation-name:s3t"/>
+<use class="tip" href="#p" style="--q:url(#s4);animation-name:s4t"/>
+<use class="tip" href="#p" style="--q:url(#s5);animation-name:s5t"/>
+<use class="tip" href="#p" style="--q:url(#s6);animation-name:s6t"/>
+<use class="tip" href="#p" style="--q:url(#s7);animation-name:s7t"/>
+<use class="tip" href="#p" style="--q:url(#s8);animation-name:s8t"/>
+</svg>
+<img class="wordmark" src="assets/svg/wordmark-sweep.svg" alt="bauzy.me">
+<a class="btn" href="home.html">开始探索</a>
 </main>
 </body>
 </html>
